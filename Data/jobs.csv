@@ -1,0 +1,2 @@
+JobId,CustomerId,VehicleRegistration,JobDescription,LabourCost,PartsCost,Status,TotalCost,PartIdUsed,QuantityUsed
+J001,C001,ABC123GP,Standard service,650.00,85.50,Completed,735.50,P001,1

@@ -1,0 +1,3 @@
+PartId,PartName,Category,QuantityInStock,UnitPrice
+P001,Oil Filter,Engine,20,85.50
+P002,Spark Plug,Ignition,50,45.00

@@ -1,0 +1,2 @@
+CustomerId,FullName,PhoneNumber,Email,Address,VehicleRegistration,VehicleMake,VehicleModel,VehicleYear
+C001,John Smith,0821234567,john@example.com,12 Oak Street,ABC123GP,Toyota,Corolla,2018
